@@ -1,0 +1,71 @@
+/* Global page container */
+.page {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Page titles */
+  .page h1, .page h2 {
+    margin-bottom: 16px;
+    font-weight: 700;
+  }
+  
+  /* Paragraphs */
+  .page p {
+    font-size: 18px;
+    margin-top: 10px;
+    line-height: 1.6;
+  }
+  
+  /* Uniform button styling */
+  .button {
+    display: inline-block;
+    padding: 12px 22px;
+    font-size: 16px;
+    background: #3498db;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    margin: 10px 5px;
+    transition: 0.2s ease;
+  }
+  
+  .button:hover {
+    background: #258cd1;
+  }
+  
+  /* UL + LI styling */
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  ul li {
+    margin: 12px 0;
+  }
+  
+  /* Common card box */
+  .card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+  }
+  
+  /* Mobile adjustments */
+  @media (max-width: 600px) {
+    .page {
+      padding: 10px;
+    }
+  
+    .button {
+      width: 100%;
+      margin-top: 12px;
+    }
+  }
+  

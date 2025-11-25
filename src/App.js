@@ -1,25 +1,33 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { GameProvider } from "./context/GameContext";
 
-function App() {
+import Home from "./pages/Home";
+import GameSelect from "./pages/GameSelect";
+import GameEasy from "./pages/GameEasy";
+import GameNormal from "./pages/GameNormal";
+import Rules from "./pages/Rules";
+import HighScores from "./pages/HighScores";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+
+import Navbar from "./components/Navbar";
+
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <GameProvider>
+      <Router>
+        <Navbar />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/games" element={<GameSelect />} />
+          <Route path="/games/easy" element={<GameEasy />} />
+          <Route path="/games/normal" element={<GameNormal />} />
+          <Route path="/rules" element={<Rules />} />
+          <Route path="/scores" element={<HighScores />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register />} />
+        </Routes>
+      </Router>
+    </GameProvider>
   );
 }
-
-export default App;

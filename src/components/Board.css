@@ -1,0 +1,71 @@
+.board {
+    display: grid;
+    gap: 2px;
+    margin: 20px auto;
+    padding: 10px;
+  }
+  
+  /* Base cell styling */
+  .cell {
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    text-align: center;
+    border: 1px solid #aaa;
+    outline: none;
+    background: white;
+  }
+  
+  /* Read-only starting cells */
+  .cell-readonly {
+    background-color: #e2e2e2;
+    font-weight: bold;
+  }
+  
+  /* Incorrect placement */
+  .cell-invalid {
+    border: 2px solid red !important;
+  }
+  
+  /* Selected cell */
+  .cell-selected {
+    background-color: #d3eaff;
+    border: 2px solid #3399ff;
+  }
+  
+  /* =====================================
+     SUBGRID BORDERS (9×9)
+     Heavy borders every 3 rows/cols
+     ===================================== */
+  
+  .r-0 .cell, .r-3 .cell, .r-6 .cell {
+    border-top: 3px solid #333 !important;
+  }
+  
+  .c-0.cell, .c-3.cell, .c-6.cell {
+    border-left: 3px solid #333 !important;
+  }
+  
+  /* Bottom border for 9×9 */
+  .r-8 .cell {
+    border-bottom: 3px solid #333 !important;
+  }
+  
+  /* =====================================
+     SUBGRID BORDERS (6×6)
+     Heavy borders every 2 rows + every 3 cols
+     ===================================== */
+  
+  .r-0 .cell, .r-2 .cell, .r-4 .cell {
+    border-top: 3px solid #333 !important;
+  }
+  
+  .c-0.cell, .c-3.cell {
+    border-left: 3px solid #333 !important;
+  }
+  
+  /* Bottom border for 6×6 */
+  .r-5 .cell {
+    border-bottom: 3px solid #333 !important;
+  }
+  

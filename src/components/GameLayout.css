@@ -1,0 +1,13 @@
+/* src/components/GameLayout.css */
+
+.game-layout {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .game-layout h2 {
+    margin-bottom: 15px;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
